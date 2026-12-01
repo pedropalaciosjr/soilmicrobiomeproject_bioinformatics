@@ -1,0 +1,16 @@
+setting,value
+website,https://blast.ncbi.nlm.nih.gov/Blast.cgi
+program,blastn (Somewhat similar sequences)
+database,16S ribosomal RNA sequences (Bacteria and Archaea)
+expect_threshold,10
+max_target_sequences,100
+run_date,
+database_version,
+query_ASVs,20
+query_ASV_IDs,ASV26618 ASV27766 ASV30990 ASV31612 ASV33765 ASV89 ASV122 ASV223 ASV231 ASV363 ASV400 ASV425 ASV468 ASV493 ASV563 ASV673 ASV710 ASV721 ASV759 ASV758
+selection: ASVs with no kingdom,5
+selection: ASVs with no phylum,15
+hits kept per ASV in curated table,5
+alignment gap-column trim,0.5
+reference used in alignment: min query coverage %,80
+reference used in alignment: max E-value,1e-05
