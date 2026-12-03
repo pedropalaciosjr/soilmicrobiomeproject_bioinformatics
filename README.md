@@ -46,7 +46,7 @@ pip install jupyter pandas numpy scipy matplotlib biopython
 
 ## Run order
 
-Open `03_unclassified_asvs/03_unclassified_asvs.ipynb` from the project folder:
+Open `03_unclassified_asvs.ipynb` from the project folder:
 
 1. **Setup, load data and check the IDs.** Setup libraries and path. Load data and check IDs
 2. **3.1 Select ASVs.** Picks 20 unclassified ASVs (the 5 most abundant with no kingdom label and the 15 most abundant with no phylum label).
