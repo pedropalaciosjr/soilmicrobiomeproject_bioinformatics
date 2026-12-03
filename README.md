@@ -1,10 +1,5 @@
 # CS 4223 Bioinformatics I: soil microbiome, unclassified ASVs and phylogeny
 
-Questions:
-
-3. Why do some ASVs (amplicon sequence variants) remain unclassified?
-4. Can sequence similarity (BLAST) and phylogeny help identify them?
-
 The data are 16S rRNA amplicon results from 25 soil samples (5 parks, 5 samples each). **Data source:** [Canvas/Class Provided]
 
 ## Folder layout
